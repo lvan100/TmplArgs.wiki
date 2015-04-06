@@ -1,8 +1,8 @@
 这个小项目展示了一套在C++中使用的模板参数拆分合并技术。
 
 在C++中，根据函数参数个数的不同区分函数重载再常见不过了。也就是说，向下面这样的函数重载在C++中是合法的。<br/>
-`int max(int a, int b) { return a>b?a:b; }
-int max(int a, int b, int c) { return max(a,b)>max(b,c)?max(a,b):max(b,c); }`
+`int max(int a, int b) { return a>b?a:b; }`<br/>
+`int max(int a, int b, int c) { return max(a,b)>max(b,c)?max(a,b):max(b,c); }`
 <br/>当我们把这条经验扩展到C++的模板系统时，它仍然是有效的。<br/>
 `template<typename T> void debug(T a, std::string b) { cout<<a<<b; }
 template<typename T, typename T1> void debug(T a, T1 b, std::string c) { cout<<a<<b<<c; }`
