@@ -4,7 +4,8 @@
 `int max(int a, int b) { return a>b?a:b; }`<br/>
 `int max(int a, int b, int c) { return max(a,b)>max(b,c)?max(a,b):max(b,c); }`
 <br/>当我们把这条经验扩展到C++的模板系统时，它仍然是有效的。<br/>
-`template<typename T> void debug(T a, std::string b) { cout<<a<<b; }`<br/>
+`template<typename T>`<br/>
+`void debug(T a, std::string b) { cout<<a<<b; }`<br/>
 `template<typename T, typename T1>`<br/>
 `void debug(T a, T1 b, std::string c) { cout<<a<<b<<c; }`
 <br/>但是当我们进一步将这条经验试图扩展到C++的类模板时，它失效了。也就是说，像下面这样的模板类在C++中是非法的（VC++编译器报告Debug模板参数太多）。
